@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+numpy
+pandas
+gurobipy
+pgeocode
+requests
+OSMPythonTools
